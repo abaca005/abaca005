@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hello!👋
+I'm Alejandro Baca, Systems & Computer Engineering Student.
+- Software engineer
+- Backend developer
+## 🛠️Technologies
+### Programming languajes
+- Java
+- Python
+- C#
+
+### Databases
+- MySQL
+
+### Tools
+- Git
+- Github
+- VsCode
+
+## Currently Working:
 
 <!--
 **abaca005/abaca005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
